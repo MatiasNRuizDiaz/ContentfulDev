@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Matías — Desarrollador Front-End</title>
+  <meta name="description" content="Sitio web personal de Matías, desarrollador front-end y estudiante de la UTN.">
+</head>
+<body>
+
+  <!-- Encabezado del sitio imagen + navegación principal -->
+  <header>
+    <a href="index.html">Matías Dev</a>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sobre-mi.html">Sobre mí</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Presentación principal usando etiquetas de Validador W3C -->
+    <section class="presentacion">
+      <h1>Hola, soy Matías</h1>
+      <p>
+        Desarrollador front-end y estudiante en la UTN. Construyo interfaces
+        claras y accesibles, con foco en HTML semántico y buenas prácticas.
+      </p>
+      <figure>
+        <img src="images/perfil.png"
+             alt="desarrollador front-end frente a su notebook">
+        <figcaption>Matías — Desarrollador Front-End.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Biografía breve -->
+    <section class="biografia">
+      <h2>Sobre mí</h2>
+      <p>
+        Estudio tecnología y me interesa el análisis de datos aplicado al
+        desarrollo web. Me gusta escribir código ordenado, semántico y fácil
+        de mantener.
+      </p>
+    </section>
+
+    <!-- Servicios / Habilidades en lista -->
+    <section class="habilidades">
+      <h2 id="titulo-habilidades">Habilidades</h2>
+      <ul>
+        <li>HTML5 semántico y accesible</li>
+        <li>CSS3 y diseño responsivo</li>
+        <li>JavaScript</li>
+        <li>Git y GitHub</li>
+        <li>Análisis de datos</li>
+      </ul>
+    </section>
+
+    <!-- Proyecto destacado: uso de <article> como contenido autónomo -->
+    <section class="proyectos">
+      <h2 id="titulo-destacado">Proyecto destacado</h2>
+      <article>
+        <h3>Calculadora interactiva</h3>
+        <p>
+          Aplicación web hecha con HTML, CSS y JavaScript. Podés ver más
+          trabajos en la sección <a href="pages/proyectos.html">Proyectos</a>.
+        </p>
+      </article>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Matías. Todos los derechos reservados.</p>
+    <nav class="footer-redes">
+      <ul>
+        <li><a href="https://github.com/tu-usuario">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/tu-usuario">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>
